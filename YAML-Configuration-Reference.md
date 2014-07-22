@@ -1,4 +1,4 @@
-TailStreamer is configured with an `application.yml` file.
+TailStreamer is configured with a `tailstreamer.yml` file.
 
     auth:
         users:
