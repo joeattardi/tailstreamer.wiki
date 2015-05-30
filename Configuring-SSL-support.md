@@ -19,3 +19,9 @@ Open up your `tailstreamer.yml` file and add the following information to enable
         keystorePassword: <keystore password>
         keystoreType: <keystore type, e.g. JKS>
         keyAlias: tailstreamer
+
+* SSL port: Enter the port number to use for SSL connections, e.g. 443 or 8443
+* Path to keystore: The path on disk to the keystore. This is usually in your home directory under $HOME/.keystore.
+* Keystore password: The password you specified when creating the keystore.
+* Keystore type: To see your keystore type, type `keytool -list`. The keystore type will be listed in the output.
+* Key alias: This is the alias you used when creating the certificate.
